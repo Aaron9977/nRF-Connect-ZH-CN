@@ -1,35 +1,45 @@
-# APK files
+# Android APK files
 *.apk
+*.aab
 
 # Build outputs
-build/
-dist/
-out/
+_work/decoded/build/
+_work/unsigned.apk
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 
 # IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
+*~
 
-# OS files
-.DS_Store
-Thumbs.db
-
-# Temporary files
-*.tmp
-*.temp
-
-# Log files
+# Logs
 *.log
 
-# Node modules (if any)
+# Node modules if any
 node_modules/
 
 # Python cache
 __pycache__/
 *.pyc
 *.pyo
+*.pyd
 
-# Unsigned APK
-unsigned.apk
+# Tools that shouldn't be committed
+_tools/apktool.jar
+_tools/baksmali.jar
+_tools/smali.jar
