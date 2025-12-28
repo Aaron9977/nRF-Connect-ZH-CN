@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:id="@id/content" android:background="@color/backgroundColor" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TableLayout android:id="@id/settings_ble" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/PreferenceCategoryLayout">
+            <TextView android:text="@string/settings_category_ble" style="@style/PreferenceCategoryTitle" />
+            <TableRow android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:id="@id/category_scanner" android:layout_marginRight="8.0dip" android:text="@string/settings_scanner" app:drawableLeftCompat="@drawable/ic_nav_scanner_selected" style="@style/PreferenceCategory" />
+                <TextView android:id="@id/category_connectivity" android:layout_marginLeft="8.0dip" android:text="@string/settings_connectivity" app:drawableLeftCompat="@drawable/ic_nav_connectivity_selected" style="@style/PreferenceCategory" />
+            </TableRow>
+            <TableRow android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:id="@id/category_dfu" android:layout_marginRight="8.0dip" android:text="@string/settings_dfu" app:drawableLeftCompat="@drawable/ic_nav_dfu_selected" style="@style/PreferenceCategory" />
+                <TextView android:id="@id/category_mcumgr" android:layout_marginLeft="8.0dip" android:text="@string/settings_mcugr" app:drawableLeftCompat="@drawable/ic_nav_nrfconnect_selected" style="@style/PreferenceCategory" />
+            </TableRow>
+        </TableLayout>
+        <View style="@style/PreferenceCategoryDivider" />
+        <TableLayout android:id="@id/settings_export" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/PreferenceCategoryLayout">
+            <TextView android:text="@string/settings_category_export" style="@style/PreferenceCategoryTitle" />
+            <TableRow android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:id="@id/category_logger" android:layout_marginRight="8.0dip" android:text="@string/settings_logger" app:drawableLeftCompat="@drawable/ic_nav_logger_selected" style="@style/PreferenceCategory" />
+                <TextView android:id="@id/category_export" android:layout_marginLeft="8.0dip" android:text="@string/settings_export" app:drawableLeftCompat="@drawable/ic_nav_save_selected" style="@style/PreferenceCategory" />
+            </TableRow>
+        </TableLayout>
+        <View style="@style/PreferenceCategoryDivider" />
+        <TableLayout android:id="@id/settings_ui" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/PreferenceCategoryLayout">
+            <TextView android:text="@string/settings_category_ui" style="@style/PreferenceCategoryTitle" />
+            <TableRow android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:id="@id/category_theme" android:layout_marginRight="8.0dip" android:text="@string/settings_theme" app:drawableLeftCompat="@drawable/ic_nav_label_selected" style="@style/PreferenceCategory" />
+                <TextView android:id="@id/category_icons" android:layout_marginLeft="8.0dip" android:text="@string/settings_icons" app:drawableLeftCompat="@drawable/ic_nav_icons" style="@style/PreferenceCategory" />
+            </TableRow>
+        </TableLayout>
+        <View style="@style/PreferenceCategoryDivider" />
+        <TableLayout android:id="@id/settings_about" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/PreferenceCategoryLayout">
+            <TextView android:text="@string/settings_category_about" style="@style/PreferenceCategoryTitle" />
+            <TableRow android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:id="@id/category_tutorial" android:layout_marginRight="8.0dip" android:text="@string/settings_tutorial" app:drawableLeftCompat="@drawable/ic_nav_tutorial_selected" style="@style/PreferenceCategory" />
+                <TextView android:id="@id/category_tutorial_update" android:layout_marginLeft="8.0dip" android:text="@string/settings_whats_new" app:drawableLeftCompat="@drawable/ic_nav_whats_new_selected" style="@style/PreferenceCategory" />
+            </TableRow>
+            <TableRow android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:id="@id/category_help" android:layout_marginRight="8.0dip" android:text="@string/settings_help" app:drawableLeftCompat="@drawable/ic_nav_qaa_selected" style="@style/PreferenceCategory" />
+                <TextView android:id="@id/category_about" android:layout_marginLeft="8.0dip" android:text="@string/settings_about" app:drawableLeftCompat="@drawable/ic_nav_info_selected" style="@style/PreferenceCategory" />
+            </TableRow>
+        </TableLayout>
+        <View style="@style/PreferenceCategoryDivider" />
+    </LinearLayout>
+</ScrollView>

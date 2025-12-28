@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:id="@id/content" android:background="@color/backgroundColor" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/settings_ble" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/PreferenceCategoryLayout">
+            <TextView android:text="@string/settings_category_ble" style="@style/PreferenceCategoryTitle" />
+            <TextView android:id="@id/category_scanner" android:text="@string/settings_scanner" app:drawableLeftCompat="@drawable/ic_nav_scanner_selected" style="@style/PreferenceCategory" />
+            <TextView android:id="@id/category_connectivity" android:text="@string/settings_connectivity" app:drawableLeftCompat="@drawable/ic_nav_connectivity_selected" style="@style/PreferenceCategory" />
+            <TextView android:id="@id/category_dfu" android:text="@string/settings_dfu" app:drawableLeftCompat="@drawable/ic_nav_dfu_selected" style="@style/PreferenceCategory" />
+            <TextView android:id="@id/category_mcumgr" android:text="@string/settings_mcugr" app:drawableLeftCompat="@drawable/ic_nav_nrfconnect_selected" style="@style/PreferenceCategory" />
+        </LinearLayout>
+        <View style="@style/PreferenceCategoryDivider" />
+        <LinearLayout android:orientation="vertical" android:id="@id/settings_export" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/PreferenceCategoryLayout">
+            <TextView android:text="@string/settings_category_export" style="@style/PreferenceCategoryTitle" />
+            <TextView android:id="@id/category_logger" android:text="@string/settings_logger" app:drawableLeftCompat="@drawable/ic_nav_logger_selected" style="@style/PreferenceCategory" />
+            <TextView android:id="@id/category_export" android:text="@string/settings_export" app:drawableLeftCompat="@drawable/ic_nav_save_selected" style="@style/PreferenceCategory" />
+        </LinearLayout>
+        <View style="@style/PreferenceCategoryDivider" />
+        <LinearLayout android:orientation="vertical" android:id="@id/settings_ui" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/PreferenceCategoryLayout">
+            <TextView android:text="@string/settings_category_ui" style="@style/PreferenceCategoryTitle" />
+            <TextView android:id="@id/category_theme" android:text="@string/settings_theme" app:drawableLeftCompat="@drawable/ic_nav_theme_selected" style="@style/PreferenceCategory" />
+            <TextView android:id="@id/category_icons" android:text="@string/settings_icons" app:drawableLeftCompat="@drawable/ic_nav_icons" style="@style/PreferenceCategory" />
+        </LinearLayout>
+        <View style="@style/PreferenceCategoryDivider" />
+        <LinearLayout android:orientation="vertical" android:id="@id/settings_about" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/PreferenceCategoryLayout">
+            <TextView android:text="@string/settings_category_about" style="@style/PreferenceCategoryTitle" />
+            <TextView android:id="@id/category_tutorial" android:text="@string/settings_tutorial" app:drawableLeftCompat="@drawable/ic_nav_tutorial_selected" style="@style/PreferenceCategory" />
+            <TextView android:id="@id/category_tutorial_update" android:text="@string/settings_whats_new" app:drawableLeftCompat="@drawable/ic_nav_whats_new_selected" style="@style/PreferenceCategory" />
+            <TextView android:id="@id/category_help" android:text="@string/settings_help" app:drawableLeftCompat="@drawable/ic_nav_qaa_selected" style="@style/PreferenceCategory" />
+            <TextView android:id="@id/category_about" android:text="@string/settings_about" app:drawableLeftCompat="@drawable/ic_nav_info_selected" style="@style/PreferenceCategory" />
+        </LinearLayout>
+        <View style="@style/PreferenceCategoryDivider" />
+    </LinearLayout>
+</ScrollView>

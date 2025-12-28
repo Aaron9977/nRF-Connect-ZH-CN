@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ListPreference app:defaultValue="45" app:entries="@array/settings_scanning_period_entries" app:entryValues="@array/settings_scanning_period_values" app:key="setting_scanning_period" app:title="@string/settings_scanning_period" app:useSimpleSummaryProvider="true" />
+    <SwitchPreferenceCompat app:defaultValue="true" app:key="settings_scanning_mode" app:summaryOff="@string/settings_scanning_mode_periodical_summary" app:summaryOn="@string/settings_scanning_mode_continues_summary" app:title="@string/settings_scanning_mode" />
+    <ListPreference app:entries="@array/settings_scanning_api_entries" app:entryValues="@array/settings_scanning_api_values" app:key="settings_scanning_api" app:title="@string/settings_scanning_api" app:useSimpleSummaryProvider="true" />
+    <ListPreference app:defaultValue="2" app:entries="@array/settings_scanning_mode_lollipop_entries" app:entryValues="@array/settings_scanning_mode_lollipop_values" app:key="settings_scanning_mode_lollipop" app:title="@string/settings_scanning_mode_lollipop" app:useSimpleSummaryProvider="true" />
+    <SwitchPreferenceCompat app:defaultValue="false" app:key="settings_scanning_batching" app:title="@string/settings_scanning_batching" />
+    <SwitchPreferenceCompat app:defaultValue="false" app:key="settings_scanning_compatibility_mode" app:summaryOff="@string/settings_scanning_all" app:summaryOn="@string/settings_scanning_legacy_only" app:title="@string/settings_scanning_compatibility_mode" />
+    <ListPreference app:defaultValue="255" app:entries="@array/settings_scanning_phy_entries" app:entryValues="@array/settings_scanning_phy_values" app:key="settings_scanning_phy" app:title="@string/settings_scanning_phy" app:useSimpleSummaryProvider="true" />
+</PreferenceScreen>

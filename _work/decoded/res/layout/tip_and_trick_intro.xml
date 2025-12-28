@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/tips_card_margin" android:layout_marginStart="@dimen/tips_card_margin_half" android:layout_marginEnd="@dimen/tips_card_margin_half" app:cardCornerRadius="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:animateLayoutChanges="true" style="?buttonBarStyle">
+        <com.google.android.material.appbar.AppBarLayout android:background="@color/dialogActionBarColor" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.Toolbar android:id="@id/toolbar_actionbar" android:layout_width="fill_parent" android:layout_height="?actionBarSize" app:logo="@drawable/ic_nav_tips_and_tricks" app:titleMarginStart="30.0dip" />
+        </com.google.android.material.appbar.AppBarLayout>
+        <ImageView android:id="@id/image" android:background="@color/listBackgroundSelected" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="@drawable/shadow_bottom" android:scaleType="centerInside" android:minHeight="140.0dip" />
+        <TextView android:textSize="16.0sp" android:id="@id/text" android:padding="@dimen/tips_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

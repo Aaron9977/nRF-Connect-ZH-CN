@@ -1,0 +1,407 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string-array name="adv_advertising_mode_values">
+    <item>低功率 (1000 ms)</item>
+    <item>平衡 (250 ms)</item>
+    <item>低延迟 (100 ms)</item>
+  </string-array>
+  <string-array name="adv_advertising_tx_power_values">
+    <item>超低 (-21 dBm)</item>
+    <item>低 (-15 dBm)</item>
+    <item>中 (-7 dBm)</item>
+    <item>高 (1 dBm)</item>
+  </string-array>
+  <string-array name="alert_categories">
+    <item>0 - 简单警报</item>
+    <item>1 - 电子邮件</item>
+    <item>2 - 新闻</item>
+    <item>3 - 通话</item>
+    <item>4 - 未接来电</item>
+    <item>5 - 短信/彩信</item>
+    <item>6 - 语音邮件</item>
+    <item>7 - 时间表</item>
+    <item>8 - 高优先级警报</item>
+    <item>9 - 即时消息</item>
+    <item>251 - 特定服务</item>
+    <item>252 - 服务特定</item>
+    <item>253 - 服务特定</item>
+    <item>254 - 服务特定</item>
+    <item>255 - 服务特定</item>
+  </string-array>
+  <string-array name="alert_commands">
+    <item>0 - 启用新传入警报通知</item>
+    <item>1 - 启用未读类别状态通知</item>
+    <item>2 - 禁用新传入警报通知</item>
+    <item>3 - 禁用未读类别状态通知</item>
+    <item>4 - 立即通知新的传入警报</item>
+    <item>5 - 立即通知未读类别状态</item>
+  </string-array>
+  <string-array name="alert_level_op_codes">
+    <item>0x00（无警报）</item>
+    <item>0x01（轻度警报）</item>
+    <item>0x02（高度戒备）</item>
+  </string-array>
+  <string-array name="dfu_app_file_browser">
+    <item>云端硬盘</item>
+    <item>文件管理器</item>
+    <item>Total Commander</item>
+    <item>搜索其他应用</item>
+  </string-array>
+  <string-array name="dfu_app_file_browser_action">
+    <item>market://details?id=com.google.android.apps.docs</item>
+    <item>market://details?id=com.rhmsoft.fm</item>
+    <item>market://details?id=com.ghisler.android.TotalCommander</item>
+    <item>market://search?q=file manager</item>
+  </string-array>
+  <string-array name="dfu_file_type">
+    <item>分发包 (ZIP)</item>
+    <item>协议栈</item>
+    <item>引导程序</item>
+    <item>应用程序</item>
+  </string-array>
+  <string-array name="dfu_op_codes">
+    <item>0x01（启动 DFU）</item>
+    <item>0x02（初始化 DFU 参数）</item>
+    <item>0x03（接收固件镜像）</item>
+    <item>0x04（验证固件）</item>
+    <item>0x05（激活镜像并重置）</item>
+    <item>0x06（重置系统）</item>
+    <item>0x07（报告接收的镜像大小）</item>
+    <item>0x08（数据包接收通知请求）</item>
+  </string-array>
+  <string-array name="eddystone_frame_types">
+    <item>UID</item>
+    <item>URL</item>
+    <item>TLM</item>
+    <item>EID</item>
+    <item>清除槽位</item>
+  </string-array>
+  <string-array name="eddystone_lock_states">
+    <item>锁定</item>
+    <item>锁定并更改锁定码</item>
+    <item>禁用自动重新锁定</item>
+  </string-array>
+  <string-array name="eddystone_security_types">
+    <item>“解析器的公共 ECDH 密钥”</item>
+    <item>锁定码</item>
+  </string-array>
+  <string-array name="eddystone_url_scheme">
+    <item>http://www.</item>
+    <item>https://www.</item>
+    <item>http://</item>
+    <item>https://</item>
+  </string-array>
+  <string-array name="formats">
+    <item>字节数组</item>
+    <item>字节</item>
+    <item>文本 (UTF-8)</item>
+    <item>无符号 8 位整数</item>
+    <item>无符号 16 位整数（小端）</item>
+    <item>无符号 16 位整数（大端）</item>
+    <item>无符号 32 位整数（小端）</item>
+    <item>无符号 32 位整数（大端）</item>
+    <item>有符号 8 位整数</item>
+    <item>有符号 16 位整数（小端）</item>
+    <item>有符号 16 位整数（大端）</item>
+    <item>有符号 32 位整数（小端）</item>
+    <item>有符号 32 位整数（大端）</item>
+    <item>浮点数 16 位 (IEEE-11073)</item>
+    <item>浮点数 32 位 (IEEE-11073)</item>
+  </string-array>
+  <array name="hover_colors">
+    <item>@color/red</item>
+    <item>@color/dark_blue</item>
+    <item>@color/orange</item>
+    <item>@color/green</item>
+    <item>@color/blue</item>
+    <item>@color/gold</item>
+    <item>@color/purple</item>
+    <item>@color/yellow</item>
+    <item>@color/brown</item>
+    <item>@color/celadon</item>
+    <item>@color/bordo</item>
+  </array>
+  <string-array name="hrm_locations">
+    <item>其他 (0)</item>
+    <item>宝箱 (1)</item>
+    <item>手腕 (2)</item>
+    <item>手指 (3)</item>
+    <item>手 (4)</item>
+    <item>耳垂 (5)</item>
+    <item>脚 (6)</item>
+  </string-array>
+  <integer-array name="log_color">
+    <item>0xFF00A9CE</item>
+    <item>0xFFB8B056</item>
+    <item>0xFF000000</item>
+    <item>0xFF238C0F</item>
+    <item>0xFFD77926</item>
+    <item>0xFFFF0000</item>
+  </integer-array>
+  <string-array name="log_levels">
+    <item>调试</item>
+    <item>详细</item>
+    <item>信息</item>
+    <item>应用</item>
+    <item>警告</item>
+    <item>错误</item>
+  </string-array>
+  <string-array name="mcumgr_commands">
+    <item>OS/回显</item>
+    <item>OS/重置</item>
+    <item>OS/McuMgr 参数</item>
+    <item>OS/应用信息</item>
+    <item>OS/引导程序名称</item>
+    <item>OS/McuBoot 模式</item>
+    <item>镜像/读取状态</item>
+    <item>镜像/测试</item>
+    <item>镜像/确认</item>
+    <item>镜像/擦除</item>
+    <item>Zephyr/擦除应用存储</item>
+    <item>统计/列表</item>
+    <item>统计/读取组</item>
+    <item>Shell/执行</item>
+    <item>SUIT/清单列表</item>
+    <item>SUIT/清单状态</item>
+    <item>SUIT/清洁</item>
+  </string-array>
+  <string-array name="mcumgr_mode">
+    <item>测试并确认</item>
+    <item>仅测试</item>
+    <item>仅确认</item>
+    <item>仅上传（不恢复）</item>
+  </string-array>
+  <string-array name="racp_filters">
+    <item>其他</item>
+    <item>0x01（血糖：序列号）</item>
+    <item>0x02（血糖：用户实际时间）</item>
+  </string-array>
+  <string-array name="racp_op_codes">
+    <item>0x01（报告存储的记录）</item>
+    <item>0x02（删除存储的记录）</item>
+    <item>0x03（中止操作）</item>
+    <item>0x04（报告存储记录数）</item>
+    <item>0x05（存储响应记录数）</item>
+    <item>0x06（响应代码）</item>
+  </string-array>
+  <string-array name="racp_operators">
+    <item>0x00（空）</item>
+    <item>0x01（所有记录）</item>
+    <item>0x02（小于或等于）</item>
+    <item>0x03（大于或等于）</item>
+    <item>0x04（在（含）范围内）</item>
+    <item>0x05（第一条记录（即最旧的记录））</item>
+    <item>0x06（最后一条记录（即最近的记录））</item>
+  </string-array>
+  <string-array name="racp_request_op_codes">
+    <item>0x01（报告存储的记录）</item>
+    <item>0x02（删除存储的记录）</item>
+    <item>0x03（中止操作）</item>
+  </string-array>
+  <string-array name="racp_status_codes">
+    <item>0x01（成功）</item>
+    <item>0x02（不支持操作码）</item>
+    <item>0x03（无效运算符）</item>
+    <item>0x04（不支持运算符）</item>
+    <item>0x05（无效操作数）</item>
+    <item>0x06（未找到记录）</item>
+    <item>0x07（中止不成功）</item>
+    <item>0x06（程序未完成）</item>
+    <item>0x06（不支持操作数）</item>
+  </string-array>
+  <string-array name="sec_dfu_op_codes">
+    <item>0x00（协议版本）</item>
+    <item>0x01（创建对象）</item>
+    <item>0x02（设置 PRN 值）</item>
+    <item>0x03（计算校验和）</item>
+    <item>0x04（执行）</item>
+    <item>0x06（选择）</item>
+    <item>0x07（获取 MTU）</item>
+    <item>0x08（写）</item>
+    <item>0x09（平）</item>
+    <item>0x0A（获取硬件版本）</item>
+    <item>0x0B（获取固件版本）</item>
+    <item>0x0C（中止）</item>
+  </string-array>
+  <string-array name="server_service_configurations">
+    <item>自定义服务</item>
+    <item>连接丢失服务</item>
+    <item>即时警报服务</item>
+    <item>当前时间服务</item>
+    <item>心率服务</item>
+  </string-array>
+  <string-array name="settings_export_csv_separators_entries">
+    <item>,（逗号）</item>
+    <item>; （分号）</item>
+    <item>\\t（选项卡）</item>
+  </string-array>
+  <string-array name="settings_export_csv_separators_values">
+    <item>,</item>
+    <item>;</item>
+    <item>\u0009</item>
+  </string-array>
+  <string-array name="settings_icons_entries">
+    <item>默认</item>
+    <item>圣诞老人模式</item>
+  </string-array>
+  <string-array name="settings_logger_entries">
+    <item>始终保存</item>
+    <item>总是问</item>
+    <item>“不要保存”</item>
+  </string-array>
+  <string-array name="settings_logger_values">
+    <item>always</item>
+    <item>ask</item>
+    <item>never</item>
+  </string-array>
+  <string-array name="settings_mcumgr_memory_alignment_entries">
+    <item>已禁用</item>
+    <item>2 字节对齐</item>
+    <item>4 字节对齐</item>
+    <item>8 字节对齐</item>
+    <item>16 字节对齐</item>
+  </string-array>
+  <string-array name="settings_mcumgr_memory_alignment_values">
+    <item>1</item>
+    <item>2</item>
+    <item>4</item>
+    <item>8</item>
+    <item>16</item>
+  </string-array>
+  <string-array name="settings_refresh_entries">
+    <item>始终</item>
+    <item>未绑定时</item>
+    <item>从不</item>
+  </string-array>
+  <string-array name="settings_refresh_values">
+    <item>always</item>
+    <item>not_bonded</item>
+    <item>never</item>
+  </string-array>
+  <string-array name="settings_scanning_api_entries">
+    <item>果冻豆（Android 4.3+）</item>
+    <item>棒棒糖（Android 5+）</item>
+  </string-array>
+  <string-array name="settings_scanning_api_values">
+    <item>18</item>
+    <item>21</item>
+  </string-array>
+  <string-array name="settings_scanning_mode_lollipop_entries">
+    <item>低功耗</item>
+    <item>平衡</item>
+    <item>低延迟</item>
+  </string-array>
+  <string-array name="settings_scanning_mode_lollipop_values">
+    <item>0</item>
+    <item>1</item>
+    <item>2</item>
+  </string-array>
+  <string-array name="settings_scanning_period_entries">
+    <item>5 秒</item>
+    <item>45 秒</item>
+    <item>1 分钟</item>
+    <item>3 分钟</item>
+    <item>5 分钟</item>
+    <item>手动</item>
+  </string-array>
+  <string-array name="settings_scanning_period_values">
+    <item>5</item>
+    <item>45</item>
+    <item>60</item>
+    <item>180</item>
+    <item>300</item>
+    <item>0</item>
+  </string-array>
+  <string-array name="settings_scanning_phy_entries">
+    <item>全部支持</item>
+    <item>LE 1M（旧版）</item>
+    <item>LE 编码（长距离）</item>
+  </string-array>
+  <string-array name="settings_scanning_phy_values">
+    <item>255</item>
+    <item>1</item>
+    <item>3</item>
+  </string-array>
+  <string-array name="settings_server_response_entries">
+    <item>收到数据</item>
+    <item>空数据</item>
+    <item>始终0x1234</item>
+  </string-array>
+  <string-array name="settings_server_response_values">
+    <item>received</item>
+    <item>empty</item>
+    <item>hex1234</item>
+  </string-array>
+  <string-array name="settings_theme_entries">
+    <item>使用系统设置</item>
+    <item>根据一天中的时间</item>
+    <item>浅色</item>
+    <item>深色</item>
+  </string-array>
+  <string-array name="tutorial_text">
+    <item>“nRF Connect 是一款可让您扫描、发现和调试低功耗蓝牙设备的应用程序。
+通过这个简短的教程来了解版本 VERSION 中可用的功能。”</item>
+    <item>“在主屏幕上，您将看到具有不同功能的选项卡。
+“扫描仪”选项卡列出了您设备范围内的所有广告蓝牙 LE 外围设备。要在 Android 6 或更高版本的设备上进行扫描，需要授予位置权限。”</item>
+    <item>点击顶视图以扩大过滤区域。您可以按名称、地址、广告数据、最强 RSSI 值缩小设备列表，排除某些设备类别，或仅显示标记为收藏夹的设备类别。点击设备旁边的图标可将其标记为收藏夹。</item>
+    <item>展开后，每一行都会以可访问的形式显示广告数据。点击带有蓝色标题的行可切换数据解析器。使用 RAW 和更多按钮显示附加信息。 CLONE 复制最后一个数据包，允许您使用 ADVERTISER 选项卡中的（几乎）相同的数据进行广告。</item>
+    <item>“使用 CONNECT 按钮建立与选定设备的连接。点击三个点可获取更多选项。使用‘自动连接’选项连接时，Android 设备将尝试自动恢复连接，以防链接丢失。”</item>
+    <item>向右滑动窗格即可查看 RSSI 图表。每个设备都通过与图表上的线条相对应的颜色来标识。信号越强，RSSI 值就越高。要将图表导出为 CSV 或 Excel 格式，请长按设备行并选择顶部菜单中的“保存”图标。</item>
+    <item>长按设备也会使该设备对应的 RSSI 线与其他设备区分开来。当多个设备被识别为相同的颜色时，这特别有用。</item>
+    <item>BONDED 选项卡列出了所有绑定的蓝牙 LE 设备，即使它们目前没有广告，或者使用其他应用程序进行连接。</item>
+    <item>如果您的设备支持外设角色，则 ADVERTISER 选项卡允许您编写广告数据包。由于 Android API 的一些限制，可以公布的数据也有一些限制。使用开关启用或禁用广告。</item>
+    <item>“使用导航菜单中的‘配置 GATT 服务器’选项，您可以自定义设备上的服务器服务、特征和描述符。然后可以通过将配置导出到 XML 文件来在您的设备之间共享配置。”</item>
+    <item>“连接后，应用程序将尝试发现服务并将其显示在列表上。点击服务行可显示嵌套特征。使用右侧的图标读取值、写入或启用通知或指示。
+如果设备支持设备固件更新配置文件，则 DFU 按钮将可见。”</item>
+    <item>配置 GATT 服务器后，您将能够设置可读特征和描述符的值，并从具有适当属性的特征发送通知或指示。</item>
+    <item>点击并按住某个服务或特征可显示上下文菜单，您可以从中复制其 UUID。如果 nRF Connect 未知 UUID，菜单将包含一个用于设置显示名称的选项。您可以从菜单中的“定义”部分导出和导入名称。</item>
+    <item>“向右滑动列表可查看事件日志。您可以在下面的微调器中自定义日志级别过滤器。如果安装了‘nRF Logger’应用程序，日志可能会存储在您的 Android 设备上。”</item>
+    <item>点击浮动按钮可打开宏窗格。宏允许您记录一组操作并通过单击按钮重播它们。支持所有客户端和服务器操作，包括读取 RSSI、请求 MTU 或连接参数（某些功能仅在 Android 5+ 上可用）。</item>
+    <item>“点击导航菜单中的‘定义’选项会列出您为未知服务和特征指定的所有名称，以及由蓝牙 SIG 或其他方分配的、nRF Connect 已知的名称。您可以导出和导入定义，以便与其他设备或 nRF Connect for Desktop 共享。”</item>
+    <item>使用设备固件更新 (DFU) 将固件更新通过无线方式发送到您的 nRF5 设备。 nRF Connect 支持来自 nRF5 SDK 的传统和安全 DFU，以及基于 Zephyr 的设备上基于 SMP 服务的设备管理 DFU。查看文档以获取更多信息。</item>
+    <item>使用 nRF Connect 应用程序自动测试您的设备。在 XML 中定义测试用例，在构建服务器上配置测试脚本并节省开发人员的时间！请访问我们的 GitHub 页面了解更多详细信息（设置 -&gt; 关于）或查看此设备上 Nordic Semiconductor 文件夹中的新脚本。</item>
+    <item>“nRF Connect 将通知保持在最低限度。如果您使用“主页”按钮离开应用程序，或在不使用“后退”按钮的情况下切换到另一个应用程序，则会显示一条通知，指示正在运行的前台服务。使用“后退”按钮可将应用程序与服务一起关闭。请参阅 Android 应用程序设置中的其他通知类型。
+
+享受 nRF 连接！”</item>
+  </string-array>
+  <string-array name="tutorial_text_update">
+    <item>距离上次更新已经有一段时间了。新版本为应用程序带来了许多视觉改进，包括支持显示截止的边到边视图。我们为常见广告类型和特征值添加了新的解析器，以及更新的公司 ID 和注册的 16 位 UUID。</item>
+    <item>在 Android 14 及更高版本上，可以控制可连接的广告数据包是否应包含常规或有限可发现标志。当广告开始超时时，设备将以 LE 有限可发现模式进行广告，否则将设置一般可发现标志。</item>
+    <item>从 Android 12 开始，该应用程序允许使用服务请求 UUID 进行广告，可以将其添加到广告数据或扫描响应中。除此之外，还修复了一个错误，该错误阻止使用蓝牙 5 中添加的功能 Advertising Extension 在可扫描广告中设置广告数据。</item>
+    <item>有时，在一部手机上使用多个连接的客户端来测试您的蓝牙 LE 外围设备非常有用。 Android 管理物理链路并允许在一个或多个应用程序中连接多个客户端。每个客户端都可以写入或读取值，并订阅值更改。使用重复连接打开另一个连接到同一设备的选项卡。</item>
+    <item>底层 DFU 库已更新，这将提高速度和可靠性。此外，该版本还通过 SMP 添加了对 SUIT（物联网软件更新）的支持，并具有轮询和推送机制。</item>
+  </string-array>
+  <string-array name="tutorial_title">
+    <item>欢迎</item>
+    <item>扫描器</item>
+    <item>筛选设备</item>
+    <item>广播详情</item>
+    <item>连接</item>
+    <item>RSSI 图表</item>
+    <item>RSSI 图表：选定设备</item>
+    <item>已绑定</item>
+    <item>广播器</item>
+    <item>GATT 服务器</item>
+    <item>已连接</item>
+    <item>服务器服务</item>
+    <item>命名服务和特征值</item>
+    <item>事件日志</item>
+    <item>宏</item>
+    <item>定义</item>
+    <item>传统和安全 DFU</item>
+    <item>自动化测试</item>
+    <item>通知</item>
+  </string-array>
+  <string-array name="tutorial_title_update">
+    <item>新功能</item>
+    <item>改进的广播</item>
+    <item>服务请求</item>
+    <item>重复连接</item>
+    <item>设备固件更新</item>
+  </string-array>
+  <string-array name="ucp_op_codes">
+    <item>0x01（注册新用户）</item>
+    <item>0x02（同意）</item>
+    <item>0x03（删除用户数据）</item>
+  </string-array>
+</resources>

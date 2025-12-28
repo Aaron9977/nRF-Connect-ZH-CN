@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.appbar.AppBarLayout android:id="@id/toolbar_actionbar" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/HeaderBar"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.MaterialToolbar android:theme="@style/ActionBarThemeOverlay" android:id="@id/toolbar" android:layout_width="fill_parent" android:layout_height="wrap_content" app:popupTheme="@style/ActionBarPopupThemeOverlay" app:titleTextAppearance="@style/ActionBar.TitleText">
+        <no.nordicsemi.android.mcp.widget.ClosableSpinner android:id="@id/toolbar_spinner" android:layout_width="wrap_content" android:layout_height="48.0dip" android:minWidth="160.0dip" />
+    </com.google.android.material.appbar.MaterialToolbar>
+</com.google.android.material.appbar.AppBarLayout>

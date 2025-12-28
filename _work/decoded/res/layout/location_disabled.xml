@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/Widget.Alert"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.material.textview.MaterialTextView android:id="@id/status" android:text="@string/no_location" android:layout_marginStart="@dimen/device_margin_left" style="@style/Widget.AlertText" />
+    <com.google.android.material.button.MaterialButton android:textColor="#ffffffff" android:id="@id/action_enable_location" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/action_enable" style="?buttonBarButtonStyle" />
+    <com.google.android.material.button.MaterialButton android:textColor="#ffffffff" android:id="@id/action_more" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/action_more" android:layout_marginEnd="@dimen/device_margin_right" style="?buttonBarButtonStyle" />
+</LinearLayout>

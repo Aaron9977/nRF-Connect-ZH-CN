@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout android:paddingLeft="@dimen/alert_dialog_padding" android:paddingTop="@dimen/alert_dialog_padding_top" android:paddingRight="@dimen/alert_dialog_padding" android:paddingBottom="@dimen/alert_dialog_padding_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TableRow android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" />
+    </TableRow>
+    <TableRow android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" />
+    </TableRow>
+    <TableRow android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" />
+    </TableRow>
+    <TableRow android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" />
+    </TableRow>
+    <TableRow android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <CheckBox android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" />
+    </TableRow>
+</TableLayout>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/listBackgroundNormal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:importantForAccessibility="no"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/listBackgroundDisabled" android:paddingLeft="12.0dip" android:paddingRight="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="36.0dip">
+        <ImageView android:id="@id/bar" android:layout_width="@dimen/packet_icon_size" android:layout_height="fill_parent" android:layout_marginTop="8.0dip" android:layout_marginRight="8.0dip" android:layout_marginBottom="8.0dip" android:src="@drawable/ic_packet_data_indicator" />
+        <TextView android:textColor="@color/text" android:id="@id/data" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:layout_marginBottom="6.0dip" android:layout_weight="1.0" android:importantForAccessibility="no" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/packets_container" android:background="@drawable/row_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:importantForAccessibility="no">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/packet_last" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="32.0dip" android:importantForAccessibility="no">
+            <ImageView android:id="@id/icon_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:src="@drawable/ic_packet_indicator" />
+            <TextView android:textAppearance="?android:textAppearanceSmall" android:id="@id/value_1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:importantForAccessibility="no" />
+            <TextView android:textAppearance="?android:textAppearanceSmall" android:textStyle="italic" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/last_packet" android:importantForAccessibility="no" />
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/packet_interval" android:paddingLeft="6.0dip" android:paddingTop="2.0dip" android:paddingBottom="2.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:drawablePadding="3.0dip" android:alpha="0.8" app:drawableLeftCompat="@drawable/ic_signal_interval_vertical" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/packet_first" android:background="?android:selectableItemBackground" android:paddingLeft="12.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="32.0dip" android:importantForAccessibility="no">
+            <ImageView android:id="@id/icon_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:src="@drawable/ic_packet_indicator" />
+            <TextView android:textAppearance="?android:textAppearanceSmall" android:id="@id/value_2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:importantForAccessibility="no" />
+            <TextView android:textAppearance="?android:textAppearanceSmall" android:textStyle="italic" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/first_packet" android:importantForAccessibility="no" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

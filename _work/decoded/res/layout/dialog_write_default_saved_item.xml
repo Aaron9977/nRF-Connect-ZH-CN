@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<no.nordicsemi.android.mcp.widget.CheckableLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/dialogBackground" android:layout_width="fill_parent" android:layout_height="60.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RadioButton android:id="@android:id/checkbox" android:focusable="false" android:focusableInTouchMode="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/alert_dialog_padding" />
+    <LinearLayout android:orientation="vertical" android:paddingLeft="16.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <TextView android:textAppearance="?android:textAppearanceListItemSmall" android:ellipsize="end" android:id="@id/display_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+        <TextView android:textAppearance="?android:textAppearanceSmall" android:id="@id/time" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textAppearance="?android:textAppearanceSmall" android:ellipsize="end" android:id="@id/data" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+    </LinearLayout>
+    <ImageButton android:id="@id/edit" android:layout_marginRight="@dimen/alert_dialog_padding" style="@style/Widget.IconButton.Edit" />
+</no.nordicsemi.android.mcp.widget.CheckableLinearLayout>

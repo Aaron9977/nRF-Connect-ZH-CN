@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout android:id="@id/drawer_layout" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <include layout="@layout/toolbar_closable_tabs" />
+        <androidx.fragment.app.FragmentContainerView android:id="@id/content" android:background="@color/backgroundColor" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" style="@style/HeaderShadow" />
+    </LinearLayout>
+    <androidx.fragment.app.FragmentContainerView android:name="no.nordicsemi.android.mcp.MenuFragment" android:layout_gravity="start" android:id="@id/navdrawer" android:background="@color/navigationMenuBackground" android:layout_width="@dimen/navdrawer_width" android:layout_height="fill_parent" />
+</androidx.drawerlayout.widget.DrawerLayout>

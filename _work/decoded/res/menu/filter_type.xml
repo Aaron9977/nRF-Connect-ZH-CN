@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="all">
+        <item android:id="@id/filter_type_connectable" android:title="@string/filter_type_connectable" />
+        <item android:id="@id/filter_type_only_ae" android:title="@string/filter_type_only_ae" />
+    </group>
+</menu>

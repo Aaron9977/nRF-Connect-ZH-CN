@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:id="@android:id/list" android:paddingBottom="@dimen/navigation_bar_height" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <TextView android:textSize="18.0sp" android:textColor="@color/placeholderText" android:id="@android:id/empty" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no_bonded_devices" android:layout_centerInParent="true" android:contentDescription="@string/no_bonded_devices" app:drawableTopCompat="@drawable/no_bonded_devices" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/no_permission" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <TextView android:textSize="18.0sp" android:textColor="@color/placeholderText" android:id="@android:id/empty" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no_permission" app:drawableTopCompat="@drawable/no_ble" />
+        <Button android:id="@id/action_grant_permission" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="32.0dip" android:text="@string/action_grant_permission" />
+    </LinearLayout>
+</RelativeLayout>

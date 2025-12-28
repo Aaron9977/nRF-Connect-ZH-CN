@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <no.nordicsemi.android.mcp.settings.AboutPreference app:icon="@drawable/ic_nav_nrfconnect_selected" app:title="@string/settings_about_mcp" />
+    <Preference app:icon="@drawable/ic_nav_github" app:summary="www.github.com/NordicSemiconductor/Android-nRF-Connect" app:title="@string/settings_about_github">
+        <intent android:action="android.intent.action.VIEW" android:data="https://github.com/NordicSemiconductor/Android-nRF-Connect" />
+    </Preference>
+    <Preference app:icon="@drawable/ic_nav_nordic" app:summary="www.nordicsemi.com" app:title="@string/settings_about_nordic">
+        <intent android:action="android.intent.action.VIEW" android:data="https://www.nordicsemi.com" />
+    </Preference>
+    <Preference app:icon="@drawable/ic_nav_thingy_selected" app:summary="www.nordicsemi.com/thingy" app:title="@string/settings_about_thingy">
+        <intent android:action="android.intent.action.VIEW" android:data="https://www.nordicsemi.com/thingy" />
+    </Preference>
+</PreferenceScreen>

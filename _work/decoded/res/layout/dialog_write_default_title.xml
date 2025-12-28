@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:paddingLeft="?dialogPreferredPadding" android:paddingRight="?dialogPreferredPadding" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:ellipsize="end" android:id="@android:id/title" android:paddingTop="@dimen/abc_dialog_padding_top_material" android:layout_width="0.0dip" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" android:textAlignment="viewStart" style="?android:windowTitleStyle" />
+    <LinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="40.0dip" android:layout_marginTop="8.0dip" style="?actionBarTabBarStyle">
+        <FrameLayout android:id="@id/tab_new" android:layout_width="wrap_content" android:layout_height="fill_parent" style="?actionBarTabStyle">
+            <TextView android:gravity="center" android:layout_gravity="center" android:layout_width="40.0dip" android:layout_height="wrap_content" android:text="@string/alert_tab_new" style="?actionBarTabTextStyle" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/tab_saved" android:layout_width="wrap_content" android:layout_height="fill_parent" style="?actionBarTabStyle">
+            <TextView android:gravity="center" android:layout_gravity="center" android:layout_width="40.0dip" android:layout_height="wrap_content" android:text="@string/alert_tab_saved" style="?actionBarTabTextStyle" />
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>

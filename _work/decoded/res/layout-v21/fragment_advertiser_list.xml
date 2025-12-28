@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <no.nordicsemi.android.mcp.widget.RemovableRecyclerView android:id="@android:id/list" android:paddingBottom="@dimen/fab_recycler_view_padding" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <TextView android:textSize="20.0sp" android:textColor="@color/placeholderText" android:gravity="center_horizontal" android:layout_gravity="center" android:id="@android:id/empty" android:paddingLeft="30.0dip" android:paddingRight="30.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no_advertising_packets" android:contentDescription="@string/no_advertising_packets" app:drawableTopCompat="@drawable/no_advertising" />
+    <com.google.android.material.floatingactionbutton.FloatingActionButton android:layout_gravity="right|bottom" android:id="@id/fab" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/fab_margin" android:src="@drawable/fab_ic_add" android:contentDescription="@string/advertisement_new" app:backgroundTint="@color/fab" app:elevation="4.0dip" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

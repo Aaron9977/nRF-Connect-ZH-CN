@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <integer-array name="log_color">
+    <item>0xFF00A9CE</item>
+    <item>0xFFEDDD2F</item>
+    <item>0xFFFFFFFF</item>
+    <item>0xFF238C0F</item>
+    <item>0xFFD77926</item>
+    <item>0xFFFF0000</item>
+  </integer-array>
+</resources>

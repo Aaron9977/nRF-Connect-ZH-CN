@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="days_time">
+    <item quantity="other">%1$d 天 + %1$d:%1$d.%1$d</item>
+    <item quantity="one">%1$d 日 + %1$d:%1$d.%1$d</item>
+  </plurals>
+  <plurals name="macros_group_details">
+    <item quantity="other">%d 项目</item>
+    <item quantity="zero">空文件夹</item>
+    <item quantity="one">1 件</item>
+    <item quantity="two">%d 项目</item>
+    <item quantity="few">%d 项目</item>
+    <item quantity="many">%d 项目</item>
+  </plurals>
+  <plurals name="mtrl_badge_content_description">
+    <item quantity="other">%d 新通知</item>
+    <item quantity="one">%d 新通知</item>
+  </plurals>
+  <plurals name="notif_message">
+    <item quantity="other">%d 连接打开</item>
+    <item quantity="one">1 个连接打开</item>
+  </plurals>
+  <plurals name="notif_message_plus_advertising">
+    <item quantity="other">广告开始，%d 连接打开</item>
+    <item quantity="one">广告开始，一个连接打开</item>
+  </plurals>
+</resources>

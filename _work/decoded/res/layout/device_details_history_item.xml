@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/listBackgroundNormal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:importantForAccessibility="no"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/history_item_title" android:background="@color/listBackgroundDisabled" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="36.0dip">
+        <ImageView android:id="@id/bar" android:layout_width="@dimen/packet_icon_size" android:layout_height="fill_parent" android:layout_marginLeft="12.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="8.0dip" android:layout_marginBottom="8.0dip" android:src="@drawable/ic_packet_data_indicator" android:importantForAccessibility="no" />
+        <TextView android:textColor="@color/text" android:id="@id/data" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:layout_marginBottom="6.0dip" android:layout_weight="1.0" android:importantForAccessibility="no" />
+        <LinearLayout android:gravity="right" android:layout_gravity="top" android:orientation="vertical" android:id="@id/avg_container" android:background="@drawable/frame" android:padding="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="6.0dip" android:layout_marginBottom="6.0dip">
+            <TextView android:textSize="12.0sp" android:textColor="@color/variant" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/adv_interval" />
+            <TextView android:textStyle="bold" android:id="@id/adv_interval" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/not_available" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/packets_container" android:background="@drawable/row_bg" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include layout="@layout/device_details_history_subitem" />
+        <include layout="@layout/device_details_history_subitem" />
+        <include layout="@layout/device_details_history_subitem" />
+        <include layout="@layout/device_details_history_subitem" />
+        <include layout="@layout/device_details_history_subitem" />
+        <include layout="@layout/device_details_history_subitem" />
+    </LinearLayout>
+</LinearLayout>

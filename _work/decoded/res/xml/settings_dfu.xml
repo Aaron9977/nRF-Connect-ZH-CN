@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    <SwitchPreferenceCompat app:defaultValue="true" app:key="settings_packet_receipt_notification_enabled" app:title="@string/settings_dfu_packets_receipt_notification_label" />
+    <EditTextPreference app:allowDividerBelow="true" app:defaultValue="10" app:dependency="settings_packet_receipt_notification_enabled" app:dialogLayout="@layout/preference_dialog_edittext_number" app:dialogMessage="@string/settings_dfu_number_of_packets_info" app:key="settings_number_of_packets" app:title="@string/settings_dfu_number_of_packets_label" app:useSimpleSummaryProvider="true" />
+    <EditTextPreference app:defaultValue="4096" app:dialogLayout="@layout/preference_dialog_edittext_number" app:dialogTitle="@string/settings_mbr_size_title" app:key="settings_mbr_size" app:title="@string/settings_mbr_size" />
+    <SwitchPreferenceCompat app:defaultValue="true" app:key="settings_keep_bond" app:title="@string/settings_dfu_keep_bond" />
+    <SwitchPreferenceCompat app:defaultValue="false" app:key="settings_assume_dfu_mode" app:title="@string/settings_dfu_assume_dfu_mode" />
+    <SwitchPreferenceCompat app:defaultValue="false" app:key="settings_disable_resume" app:title="@string/settings_dfu_disable_resume" />
+    <SwitchPreferenceCompat app:defaultValue="false" app:key="settings_disable_mtu_request" app:title="@string/settings_dfu_disable_mtu_request" />
+    <SwitchPreferenceCompat app:defaultValue="false" app:key="settings_force_scan_for_bootloader_in_legacy_dfu" app:title="@string/settings_dfu_force_scan_for_bootloader_legacy" />
+    <no.nordicsemi.android.mcp.settings.AboutDfuPreference app:allowDividerAbove="true" app:summary="@string/settings_dfu_about_summary" app:title="@string/settings_dfu_about" />
+</PreferenceScreen>

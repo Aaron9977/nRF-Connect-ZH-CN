@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<no.nordicsemi.android.mcp.widget.connection.macro.MacroItemView android:background="@color/listRemovableBackground" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/removable" android:background="@color/listBackgroundNormal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <no.nordicsemi.android.mcp.widget.ForegroundLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/macro_main" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="48.0dip" app:foreground="@color/red">
+            <ImageView android:id="@id/icon" android:background="@drawable/ic_macro_icon_bg" android:layout_width="@dimen/device_icon_size" android:layout_height="@dimen/device_icon_size" android:layout_marginLeft="8.0dip" android:src="@drawable/ic_macro_icon_play" android:scaleType="center" android:importantForAccessibility="no" />
+            <TextView android:textSize="16.0sp" android:ellipsize="end" android:id="@id/display_name" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:lines="1" android:layout_weight="1.0" />
+            <ProgressBar android:id="@id/progress_indicator" android:layout_width="40.0dip" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" style="?android:progressBarStyleSmall" />
+            <ImageButton android:id="@id/action_play" android:layout_width="56.0dip" android:layout_height="40.0dip" android:contentDescription="@string/action_play" style="@style/Widget.IconButton.Play" />
+            <ImageButton android:id="@id/action_more" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginRight="16.0dip" android:contentDescription="@string/action_more" style="@style/Widget.IconButton.Overflow" />
+        </no.nordicsemi.android.mcp.widget.ForegroundLinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/actions_list" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <include android:id="@id/error" android:visibility="gone" layout="@layout/macro_action_item" />
+            <LinearLayout android:gravity="center_vertical" android:id="@id/actions" android:paddingLeft="6.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="48.0dip">
+                <ImageButton android:id="@id/action_step_over" android:layout_width="40.0dip" android:layout_height="40.0dip" android:contentDescription="@string/macros_step_over" style="@style/Widget.IconButton.NextOperation" />
+                <ImageButton android:id="@id/action_skip" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="16.0dip" android:contentDescription="@string/macros_skip" style="@style/Widget.IconButton.SkipOperation" />
+                <ImageButton android:id="@id/action_restart" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="16.0dip" android:contentDescription="@string/macros_reset" style="@style/Widget.IconButton.RestartOperation" />
+                <CheckBox android:id="@id/option_loop" android:layout_width="wrap_content" android:layout_height="40.0dip" android:layout_marginLeft="22.0dip" android:button="@drawable/ic_action_repeat" android:contentDescription="@string/macros_play_in_loop" />
+            </LinearLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@android:id/list" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+</no.nordicsemi.android.mcp.widget.connection.macro.MacroItemView>

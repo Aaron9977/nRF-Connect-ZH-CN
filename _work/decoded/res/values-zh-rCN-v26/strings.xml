@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="adv_advertising_mode">间隔: &lt;160 – 16777215&gt;</string>
+  <string name="adv_advertising_tx_power">发射功率级别: &lt;-127 – 1&gt; (dBm)</string>
+  <string name="adv_timeout_error">时长不能为空</string>
+  <string name="adv_timeout_hint">持续时间（毫秒）</string>
+  <string name="adv_timeout_title">广告时长</string>
+  <string name="adv_timeout_too_long_error">最长持续时间为 655350 ms</string>
+  <string name="adv_anonymous">匿名</string>
+  <string name="adv_extended_mode">广播扩展</string>
+  <string name="adv_include_tx_power">包括发射功率</string>
+  <string name="adv_interval_calc">* %d = %dms</string>
+  <string name="adv_interval_parsing_error">间隔超出范围</string>
+  <string name="adv_max_events_error">值不能为空</string>
+  <string name="adv_max_events_hint">事件数量 (1 – 255)</string>
+  <string name="adv_max_events_not_valid">值必须在 1 – 255 范围内</string>
+  <string name="adv_max_events_title">最大广告事件数</string>
+  <string name="adv_no_maximum">无上限</string>
+  <string name="adv_primary_phy_label">主要物理层：</string>
+  <string name="adv_secondary_phy_label">辅助物理层：</string>
+  <string name="adv_tx_power_level_parsing_error">发射功率级别超出范围</string>
+</resources>

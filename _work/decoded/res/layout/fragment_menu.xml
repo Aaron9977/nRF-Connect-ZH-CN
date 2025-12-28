@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:paddingBottom="@dimen/navigation_bar_height" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/logo" android:background="?colorPrimaryDark" android:paddingTop="@dimen/navdrawer_padding_top" android:paddingBottom="@dimen/navdrawer_padding_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:importantForAccessibility="no" app:srcCompat="@drawable/nordic_logo_horiz_white" />
+        <FrameLayout android:id="@id/action_scanner" android:background="@drawable/menu_item_background" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="?android:selectableItemBackground">
+            <TextView android:text="@string/nav_devices" app:drawableStartCompat="@drawable/ic_nav_scanner" style="@style/DrawerItem" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/action_gatt_server" android:background="@drawable/menu_item_background" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="?android:selectableItemBackground">
+            <TextView android:text="@string/nav_gatt_server" app:drawableStartCompat="@drawable/ic_nav_gatt_server" style="@style/DrawerItem" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/action_manage_favorites" android:background="@drawable/menu_item_background" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="?android:selectableItemBackground">
+            <TextView android:text="@string/nav_favorite" app:drawableStartCompat="@drawable/ic_nav_star" style="@style/DrawerItem" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/action_user_data" android:background="@drawable/menu_item_background" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="?android:selectableItemBackground">
+            <TextView android:text="@string/nav_definitions" app:drawableStartCompat="@drawable/ic_nav_label" style="@style/DrawerItem" />
+        </FrameLayout>
+        <TextView android:id="@id/action_open_logger" android:background="?android:selectableItemBackground" android:text="@string/nav_open_logger" app:drawableEndCompat="@drawable/ic_nav_exit" app:drawableStartCompat="@drawable/ic_nav_logger_normal" style="@style/DrawerItem" />
+        <View style="@style/DrawerDivider" />
+        <TextView android:id="@id/action_device_information" android:background="?android:selectableItemBackground" android:text="@string/nav_device_information" app:drawableStartCompat="@drawable/ic_nav_device" style="@style/DrawerItem" />
+        <TextView android:id="@id/action_tips_and_tricks" android:background="?android:selectableItemBackground" android:text="@string/nav_tips_and_tricks" app:drawableEndCompat="@drawable/ic_new_tips" app:drawableStartCompat="@drawable/ic_nav_tips_and_tricks" style="@style/DrawerItem" />
+        <TextView android:id="@id/action_settings" android:background="?android:selectableItemBackground" android:text="@string/nav_settings" app:drawableStartCompat="@drawable/ic_nav_settings_normal" style="@style/DrawerItem" />
+        <TextView android:id="@id/action_feedback" android:background="?android:selectableItemBackground" android:text="@string/nav_feedback" app:drawableEndCompat="@drawable/ic_nav_exit" app:drawableStartCompat="@drawable/ic_nav_send_feedback_normal" style="@style/DrawerItem" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string-array name="adv_primary_phy">
+    <item>LE 1M（旧版）</item>
+    <item>LE 编码（长距离）</item>
+  </string-array>
+  <string-array name="adv_secondary_phy">
+    <item>LE 1M（旧版）</item>
+    <item>LE 2M（高速）</item>
+    <item>LE 编码（长距离）</item>
+  </string-array>
+</resources>

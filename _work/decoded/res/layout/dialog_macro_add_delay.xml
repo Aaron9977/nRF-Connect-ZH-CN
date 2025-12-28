@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/alert_dialog_padding" android:paddingTop="@dimen/alert_dialog_padding_top" android:paddingRight="@dimen/alert_dialog_padding" android:paddingBottom="@dimen/alert_dialog_padding_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageButton android:id="@id/action_subtract" android:layout_width="42.0dip" android:layout_height="42.0dip" android:layout_marginLeft="16.0dip" style="@style/Widget.IconButton.Subtract" />
+        <TextView android:textSize="28.0sp" android:gravity="center_horizontal" android:id="@id/value" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <ImageButton android:id="@id/action_add" android:layout_width="42.0dip" android:layout_height="42.0dip" android:layout_marginRight="16.0dip" style="@style/Widget.IconButton.Add" />
+    </LinearLayout>
+    <SeekBar android:id="@id/delay" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="24.0dip" android:max="499" android:progress="29" />
+</LinearLayout>

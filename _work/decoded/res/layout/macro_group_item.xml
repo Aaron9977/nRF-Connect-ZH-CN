@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/listRemovableBackground" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <no.nordicsemi.android.mcp.widget.ForegroundRelativeLayout android:gravity="center_vertical" android:id="@id/removable" android:background="@color/listBackgroundNormal" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="48.0dip" app:foreground="?android:selectableItemBackground">
+        <ImageView android:id="@id/icon" android:layout_width="@dimen/device_icon_size" android:layout_height="@dimen/device_icon_size" android:layout_marginLeft="8.0dip" android:src="@drawable/ic_macro_group" android:scaleType="center" android:layout_centerVertical="true" android:importantForAccessibility="no" />
+        <TextView android:textSize="16.0sp" android:ellipsize="end" android:id="@id/display_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginTop="2.0dip" android:lines="1" android:layout_toLeftOf="@id/action_more" android:layout_toRightOf="@id/icon" />
+        <TextView android:textSize="12.0sp" android:textColor="?android:textColorSecondary" android:ellipsize="end" android:id="@id/details" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:lines="1" android:layout_toLeftOf="@id/action_more" android:layout_toRightOf="@id/icon" android:layout_below="@id/display_name" />
+        <ImageButton android:id="@id/action_more" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginRight="16.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@string/action_more" style="@style/Widget.IconButton.Overflow" />
+    </no.nordicsemi.android.mcp.widget.ForegroundRelativeLayout>
+</FrameLayout>

@@ -1,0 +1,17 @@
+.class public Lio/runtime/mcumgr/ble/exception/McuMgrDisconnectedException;
+.super Lio/runtime/mcumgr/exception/McuMgrException;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lio/runtime/mcumgr/exception/McuMgrException;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method

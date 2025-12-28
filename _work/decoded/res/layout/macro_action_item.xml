@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:enabled="false" android:layout_marginLeft="17.0dip" android:layout_marginRight="16.0dip" android:text="@string/macros_deserialization_error" style="@style/Widget.MacroAction"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

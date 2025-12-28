@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="notif_title">服务在后台运行</string>
+  <string name="notif_title_fg">服务正在运行</string>
+</resources>

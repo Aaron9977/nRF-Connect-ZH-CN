@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_menu_save_light" android:title="@string/menu_action_save" app:showAsAction="never">
+        <menu>
+            <item android:icon="@drawable/ic_menu_txt" android:id="@id/action_save" android:title="@string/menu_action_save_to_file" />
+            <item android:icon="@drawable/ic_menu_csv" android:id="@id/action_save_graph_csv" android:title="@string/menu_action_save_graph_csv" />
+            <item android:icon="@drawable/ic_menu_excel" android:id="@id/action_save_graph_excel" android:title="@string/menu_action_save_graph_excel" />
+        </menu>
+    </item>
+</menu>

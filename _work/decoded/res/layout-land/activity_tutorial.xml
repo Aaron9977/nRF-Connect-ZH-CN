@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/container" android:layout_width="fill_parent" android:layout_height="fill_parent" android:baselineAligned="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="2.0">
+        <include layout="@layout/activity_tutorial_animation" />
+        <ImageView android:layout_gravity="center" android:id="@id/main_connect" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="32.0dip" android:layout_marginTop="3.0dip" android:src="@drawable/tutorial_main_connect" android:alpha="0.0" android:importantForAccessibility="no" />
+        <ImageView android:layout_gravity="center" android:id="@id/tutorial_app_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/tutorial_app_icon" android:alpha="1.0" android:importantForAccessibility="no" />
+        <ImageView android:layout_gravity="center" android:id="@id/dfu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/tutorial_dfu" android:alpha="0.0" android:importantForAccessibility="no" />
+        <ImageView android:layout_gravity="center" android:id="@id/automated_tests" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/tutorial_automated_tests" android:alpha="0.0" android:importantForAccessibility="no" />
+        <ImageView android:layout_gravity="center" android:id="@id/notification" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/tips_service_in_background" android:alpha="0.0" android:importantForAccessibility="no" />
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="3.0">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="right" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/tutorial_bg_triangle" app:tint="@color/colorTutorialTop" />
+            <androidx.viewpager2.widget.ViewPager2 android:id="@id/pager" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip" app:srcCompat="@drawable/tutorial_nordic_logo" />
+        </FrameLayout>
+        <com.google.android.material.tabs.TabLayout android:id="@id/indicator" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" app:tabBackground="@drawable/dot_pager" app:tabGravity="center" app:tabIndicatorHeight="0.0dip" app:tabMaxWidth="10.0dip" app:tabMinWidth="10.0dip" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="@dimen/tutorial_page_padding" android:paddingRight="@dimen/tutorial_page_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/tutorial_page_padding">
+            <TextView android:textAppearance="?android:textAppearanceLarge" android:textStyle="bold" android:textColor="@color/colorTutorialAction" android:id="@id/action_done" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="@string/action_done" android:alpha="0.0" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

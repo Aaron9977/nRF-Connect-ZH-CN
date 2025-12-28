@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    <SwitchPreferenceCompat app:defaultValue="true" app:key="settings_auto_service_discovery" app:summaryOff="@string/settings_auto_service_discovery_disabled" app:summaryOn="@string/settings_auto_service_discovery_enabled" app:title="@string/settings_auto_service_discovery" />
+    <SwitchPreferenceCompat app:defaultValue="false" app:key="settings_auto_abort_reliable_write" app:summaryOff="@string/settings_auto_abort_reliable_write_disabled" app:summaryOn="@string/settings_auto_abort_reliable_write_enabled" app:title="@string/settings_auto_abort_reliable_write" />
+    <ListPreference app:defaultValue="always" app:entries="@array/settings_refresh_entries" app:entryValues="@array/settings_refresh_values" app:key="settings_refresh_after_disconnect" app:title="@string/settings_refresh_after_disconnect" app:useSimpleSummaryProvider="true" />
+    <SwitchPreferenceCompat app:defaultValue="true" app:key="settings_show_incoming_connection" app:summaryOff="@string/settings_discover_incoming_connections_disabled" app:summaryOn="@string/settings_discover_incoming_connections_enabled" app:title="@string/settings_discover_incoming_connections" />
+    <ListPreference app:defaultValue="received" app:entries="@array/settings_server_response_entries" app:entryValues="@array/settings_server_response_values" app:key="settings_server_response_type" app:title="@string/settings_server_response" app:useSimpleSummaryProvider="true" />
+</PreferenceScreen>

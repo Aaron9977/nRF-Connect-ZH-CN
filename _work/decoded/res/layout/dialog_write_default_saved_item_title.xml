@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/dialogBackground" android:paddingLeft="@dimen/alert_dialog_padding" android:paddingTop="6.0dip" android:paddingRight="@dimen/alert_dialog_padding" android:paddingBottom="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textStyle="bold" android:textColor="?colorAccent" android:id="@id/title" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/gray" android:id="@id/info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/alert_saved_title_others_info" />
+</LinearLayout>

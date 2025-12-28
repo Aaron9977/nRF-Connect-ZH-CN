@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/tips_card_margin" android:foreground="?selectableItemBackground" android:layout_marginStart="@dimen/tips_card_margin_half" android:layout_marginEnd="@dimen/tips_card_margin_half" app:cardCornerRadius="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="18.0sp" android:gravity="center" android:id="@id/text" android:padding="@dimen/tips_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" android:drawablePadding="8.0dip" android:textAllCaps="true" app:drawableTopCompat="@drawable/tips_cat_general" />
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.appbar.AppBarLayout android:id="@id/toolbar_actionbar" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/HeaderBar"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.MaterialToolbar android:theme="@style/ActionBarThemeOverlay" android:id="@id/toolbar" android:layout_width="fill_parent" android:layout_height="?actionBarSize" app:popupTheme="@style/ActionBarPopupThemeOverlay" app:titleTextAppearance="@style/ActionBar.TitleText" />
+    <com.google.android.material.tabs.TabLayout android:theme="@style/ActionBarThemeOverlay" android:id="@id/toolbar_tabs" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" app:tabGravity="fill" app:tabIndicatorColor="@color/darkTabsIndicatorColor" app:tabIndicatorHeight="3.0dip" app:tabMinWidth="110.0dip" app:tabMode="scrollable" app:tabTextColor="@color/tab_color" style="@style/Widget.MaterialComponents.TabLayout.Colored" />
+</com.google.android.material.appbar.AppBarLayout>

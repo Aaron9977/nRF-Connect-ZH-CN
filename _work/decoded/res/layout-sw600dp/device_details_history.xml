@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/logAndGraphBackground" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="200.0dip">
+        <TextView android:gravity="center" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/graph_not_available" />
+        <include android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/history_graph" />
+    </FrameLayout>
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginRight="1.0px" android:foreground="@drawable/action_bar_shadow" android:layout_weight="1.0">
+        <androidx.recyclerview.widget.RecyclerView android:id="@android:id/list" android:background="@drawable/white_list_background" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+</LinearLayout>
